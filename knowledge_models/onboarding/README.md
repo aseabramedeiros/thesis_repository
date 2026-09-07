@@ -1,4 +1,4 @@
-## Semantic Onboarding
+# Semantic Onboarding
 
 This directory contains the Formal Knowledge Models generated during the Semantic Onboarding process described in the thesis.
 
