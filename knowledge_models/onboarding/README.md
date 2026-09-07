@@ -4,8 +4,8 @@ Semantic Onboarding progressively transforms heterogeneous organizational artifa
 
 The artifacts in this directory correspond to the main stages of this process.
 
-# Directory Structure
-# TBox/
+## Directory Structure
+### TBox/
 
 Contains the controlled semantic vocabulary established during TBox Bootstrapping.
 
@@ -15,7 +15,7 @@ The directory includes the selected reference semantic model and the resulting b
 
 Once established, the TBox remains frozen during ABox generation, ensuring that all organizational artifacts are represented using a common controlled vocabulary.
 
-# ABox/
+### ABox/
 
 Contains the artifact-specific ABox models generated from the organizational corpus using the frozen TBox.
 
@@ -25,7 +25,7 @@ The current corpus contains 68 service-contract models. Together, these models p
 
 At this stage, the models are semantically structured but have not yet been projected onto the adopted foundational ontology.
 
-# UFO_Service_Contracts/
+### UFO_Service_Contracts/
 
 Contains the service-contract ontology adopted as the ontological foundation for the subsequent projection stage.
 
@@ -33,7 +33,7 @@ The ontology was derived from the service-contract conceptualization presented b
 
 This model provides the ontological categories and relations used to interpret the organizational knowledge represented in the ABox models.
 
-# ABox_UFO_Service_Contracts/
+### ABox_UFO_Service_Contracts/
 
 Contains the ontology-projected versions of the artifact-specific ABox models.
 
@@ -41,7 +41,7 @@ Each model results from projecting an ABox representation onto the adopted servi
 
 These models constitute the ontologically grounded representations produced by Semantic Onboarding and contribute to the Formal Knowledge Model used by the subsequent stages of the methodology.
 
-# Semantic Onboarding Progression
+## Semantic Onboarding Progression
 
 The relationship among the directories can be summarized as follows:
 
@@ -56,11 +56,11 @@ TBox Bootstrapping → ABox Generation → Ontology Projection
 
 The separation between controlled semantic modeling and ontological projection is intentional. The TBox first establishes representational consistency across the organizational corpus, while the subsequent ontology projection introduces the ontological commitments required to construct the Formal Knowledge Model.
 
-# Representation
+## Representation
 
 All formal knowledge models in this directory are represented in Prolog. This allows the generated knowledge artifacts to remain both human-inspectable and computationally executable, supporting their subsequent use by the symbolic reasoning components of the architecture.
 
-# Relation to the Thesis
+## Relation to the Thesis
 
 These artifacts correspond to the Semantic Onboarding implementation documented in Appendix A of the thesis. In particular:
 TBox Bootstrapping corresponds to Notebook 2;
