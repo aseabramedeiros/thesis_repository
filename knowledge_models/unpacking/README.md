@@ -1,4 +1,4 @@
-## Ontological Unpacking Knowledge Models
+# Ontological Unpacking
 
 This directory contains the artifacts produced during the Ontological Unpacking process described in the thesis.
 
