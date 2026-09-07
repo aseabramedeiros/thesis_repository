@@ -1,3 +1,5 @@
+## Semantic Onboarding
+
 This directory contains the Formal Knowledge Models generated during the Semantic Onboarding process described in the thesis.
 
 Semantic Onboarding progressively transforms heterogeneous organizational artifacts into formal knowledge representations under a controlled vocabulary and subsequently grounds these representations in the adopted ontological foundation.
