@@ -1,4 +1,4 @@
-% ===== KOA Semantic Ground (LLM-only, unified; contract-independent; no contract text) =====
+% ===== KOA Semantic Bridge (LLM-only, unified; contract-independent; no contract text) =====
 % generated_at_utc: 2026-02-25T21:04:10Z
 % requirements_file: KOA_semantic_requirements_normalized.pl
 % contracts_dir: /content/drive/MyDrive/KOA/onboarding/contratos_COM_UFO
