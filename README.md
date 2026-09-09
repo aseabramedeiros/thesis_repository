@@ -1,4 +1,5 @@
-# thesis_repository
+# Constructing and Exploring Knowledge for Decision Support
+# PhD Thesis Repository
 
 Companion repository for the PhD thesis on ontology-guided knowledge construction and neuro-symbolic exploration for organizational decision support.
 
