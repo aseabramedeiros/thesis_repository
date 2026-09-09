@@ -43,11 +43,9 @@ It supports the aggregation of contract-level results and the calculation of eva
 
 #### KOA_evidence_grounding_evaluation_results_v2.ipynb
 
-Refined version of the evaluation-results analysis.
+Second-generation evaluation analysis based on a less conservative neural assessment behavior.
 
-This notebook contains the later aggregation and analysis used to produce the final quantitative results reported in the thesis, including corpus-level and criterion-level grounding coverage.
-
-Where the two result notebooks differ, `v2` should be considered the most recent analysis version.
+This version is useful for analyzing the sensitivity of neuro-symbolic grounding coverage to the behavior of the neural subsystem.
 
 #### KOA_neuro_symbolic_evaluation.txt
 
