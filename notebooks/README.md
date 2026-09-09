@@ -10,52 +10,14 @@ The implementation follows two initially independent paths.
 
 The organizational knowledge path is implemented through Semantic Onboarding:
 
-Organizational Artifacts
-        |
-        v
-01 — Semantic Model Generation
-        |
-        v
-Candidate Semantic Models
-        |
-        v
-02 — TBox Bootstrapping
-        |
-        v
-Frozen Vocabulary
-        |
-        v
-03 — ABox Generation
-        |
-        v
-Artifact-Specific ABoxes
-        |
-        v
-04 — Ontology Projection
-        |
-        v
-Formal Knowledge Model
+Organizational Artifacts | 01 — Semantic Model Generation | Candidate Semantic Models | 02 — TBox Bootstrapping | Frozen Vocabulary | 03 — ABox Generation | Artifact-Specific ABoxes | 04 — Ontology Projection | Formal Knowledge Model
 
 
 In parallel, the decision semantics path is implemented through Ontological Unpacking:
 
-Business Intent Specification
-        |
-        v
-05 — Ontological Unpacking
-        |
-        v
-Decision Model
+Business Intent Specification | 05 — Ontological Unpacking | Decision Model
 
 
 The two knowledge spaces are subsequently connected through Semantic Bridging:
 
-Decision Model + Formal Knowledge Model
-                |
-                v
-06 — Semantic Bridging
-                |
-                v
-Semantic Bridge Model
-
-
+Decision Model + Formal Knowledge Model | 06 — Semantic Bridging | Semantic Bridge Model
